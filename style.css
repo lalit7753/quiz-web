@@ -1,0 +1,36 @@
+        body{
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: lightslategray;
+        }
+        div{
+            margin: 500px;
+            text-align: center;
+            background-color: aqua;
+            padding: 30px;
+            border-radius: 20px;
+            width: 350px;
+            justify-content: center;
+            align-items: center;
+        }
+        button{
+               border-radius: 10px;
+               text-align: center;
+               padding: 7px;
+               width: 100px;
+               font-size: large;
+               font-weight: bold;
+               background-color: whitesmoke;
+               justify-content: center;
+               align-items: center;
+        }
+        h1{
+            margin-bottom:50px ;
+            text-align: center;
+            justify-content: center;
+        }
+         

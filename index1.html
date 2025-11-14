@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>index.1</title>
+<style>
+    body {
+    margin: 0;
+    padding: 0;
+    background: #74d0ec;
+    font-family: Arial, sans-serif;
+
+    display: inline;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.quiz-box {
+    width: 60%;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.quiz-box h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.question {
+    margin-bottom: 25px;
+    background-color: rgb(196, 214, 255);
+    padding: 15px;
+    border-radius: 10px;
+
+}
+
+.question p {
+    margin-bottom: 10px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.question ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.question ul li {
+    display: block;
+    background: #f0f8ff;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    font-size: 16px;
+}
+.answer {
+    display: none;
+    margin-top: 5px;
+    font-weight: 700;
+    color: rgb(0, 0, 0);
+    background-color: greenyellow;
+    border-radius: 6px;
+    text-align: center;
+}
+h2{
+    text-align: center;
+    justify-content: center;
+    margin-left: 650px;
+    background-color: rgb(241, 255, 52);
+    border-radius: 50px;
+    margin-top: 30px;
+    margin-bottom: 60PX;
+    padding: 10PX;
+    font-weight: bold;
+    width: 200PX;
+}
+.toggle-btn{
+    justify-content: center;
+    align-items: center;
+    border-radius: 50PX;
+    width: 100px;
+    height: 30px;
+    font-weight: bold;
+    background-color: bisque;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+</style>
+</head>
+<body>
+    <div class="quiz box">
+        <h2>HTML TEST</h2>
+
+        <div class="question">
+
+            <p>1. HTML ka full form kya hai?</p>
+<ul>
+        <li><label>
+            <input type="radio" name="q1" value="A">
+            A. Hyper Trainer Marking Language</label></li>
+    <li><label>
+            <input type="radio" name="q1" value="B">B. Hyper Text Markup Language </label></li>
+    <li><label>
+            <input type="radio" name="q1" value="C">
+            C. High Text Marking Language
+        </label></li>
+    <li><label>
+            <input type="radio" name="q1" value="D">D. Hyper Text Marketing Language</label></li>
+</ul>
+<button class="toggle-btn" onclick="toggleAns(1)">Show Ans</button>
+<p class="answer" id="ans1">Correct Answer : B. Hyper Text Markup Language </p>
+<p>2. Kaun sa tag HTML document ka title set karta hai?</p>
+<ul>
+    <li><label>
+            <input type="radio" name="q2" value="A">A. &lt;body&gt;</li>
+    <li><label>
+            <input type="radio" name="q2" value="B">B. &lt;title&gt;</li>
+    <li><label>
+            <input type="radio" name="q2" value="C">C. &lt;head&gt;</li>
+    <li><label>
+            <input type="radio" name="q2" value="D">D. &lt;h1&gt;</li>
+</ul>
+<button class="toggle-btn" onclick="toggleAns(2)">Show Ans</button>
+<p class="answer" id="ans2">Correct Answer : B. &gt;title&gt; </p>
+
+<p>3. HTML me sabse bada heading tag kaun sa hota hai?</p>
+<ul>
+    <li><label>
+            <input type="radio" name="q3" value="A">A. &lt;h6&gt;</li>
+    <li><label>
+            <input type="radio" name="q3" value="B">B. &lt;h3&gt;</li>
+    <li><label>
+            <input type="radio" name="q3" value="C">C. &lt;h1&gt;</li>
+    <li><label>
+            <input type="radio" name="q3" value="D">D. &lt;h5&gt;</li>
+</ul>
+<button class="toggle-btn" onclick="toggleAns(3)">Show Ans</button>
+<p class="answer" id="ans3">Correct Answer : C. &lt;h1&gt;</p>
+
+<p>4. Kaun sa tag line break ke liye use hota hai?</p>
+<ul>
+    <li><label>
+            <input type="radio" name="q4" value="A">A. &lt;lb&gt;</li>
+    <li><label>
+            <input type="radio" name="q4" value="B">B. &lt;break&gt;</li>
+    <li><label>
+            <input type="radio" name="q4" value="C">C. &lt;br&gt;</li>
+    <li><label>
+            <input type="radio" name="q4" value="D">D. &lt;line&gt;</li>
+</ul>
+<button class="toggle-btn" onclick="toggleAns(4)">Show Ans</button>
+<p class="answer" id="ans4">Correct Answer : C. &lt;br&gt; </p>
+
+<p>5. HTML me image insert karne ka sahi tag kaun sa hai?</p>
+<ul>
+    <li><label>
+            <input type="radio" name="q5" value="A">A. &lt;img src="image.jpg"&gt;</li>
+    <li><label>
+            <input type="radio" name="q5" value="B">B. &lt;image href="image.jpg"&gt;</li>
+    <li><label>
+            <input type="radio" name="q5" value="C">C. &lt;pic link="image.jpg"&gt;</li>
+    <li><label>
+            <input type="radio" name="q5" value="D">D. &lt;img link="image.jpg"&gt;</li>
+</ul>
+<button class="toggle-btn" onclick="toggleAns(5)">Show Ans</button>
+<p class="answer" id="ans5">Correct Answer : A. &lt;img src="image.jpg"&gt;</p>
+<script src="script.js"></script>
+</body>
+</html>
